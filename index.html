@@ -36,10 +36,19 @@ html
     .hero {
       max-width: 900px;
       margin: 0 auto;
-      padding: 80px 24px 60px;
+      padding: 60px 24px 60px;
       text-align: center;
     }
-    .hero h1 { font-size: 36px; margin-bottom: 12px; }
+    .hero img {
+      width: 180px;
+      height: 180px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-bottom: 20px;
+      border: 4px solid #fff;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    }
+    .hero h1 { font-size: 32px; margin-bottom: 12px; }
     .hero p { color: #6b7280; font-size: 17px; margin-bottom: 28px; }
     .btn {
       display: inline-block;
@@ -98,6 +107,8 @@ html
   </header>
 
   <div class="hero">
+    <!-- 下面这行就是你的照片，文件名用 %20 处理了空格 -->
+    <img src="Screenshot_2026-12-18-13-23-04-375_com.tencent.mm.jpg" alt="张芳琳">
     <h1>你好，我是杨猛的狗，我叫张芳琳</h1>
     <p>这里写一句简短的自我介绍。</p>
     <a class="btn" href="#works">看看我的作品</a>
@@ -119,7 +130,7 @@ html
 
   <section id="contact">
     <h2>联系我</h2>
-    <p>邮箱：you@example.com</p>
+    <p>邮箱：3178733910@qq.com</p>
   </section>
 
   <footer>© 2026 张芳琳的网站</footer>
